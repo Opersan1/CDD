@@ -21,9 +21,9 @@
 ```sql
 PRAGMA foreign_keys = ON;
 
--- Актуальный каталог
+
 SELECT * FROM catalog WHERE available > 0 AND price_rub IS NOT NULL ORDER BY name, size;
 
--- Заказы и их состав
+
 SELECT * FROM order_list ORDER BY order_date DESC;
 SELECT * FROM order_details WHERE order_id = 1001;
